@@ -1,5 +1,5 @@
 ---
-picture: image/tabs_thum.png
+picture: image/more_tabs.png
 tags: [妙招, 网页]
 date: 2022-02-23
 ---
