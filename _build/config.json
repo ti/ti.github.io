@@ -1,13 +1,14 @@
 {
   "Watch": false,
-  "Server":true,
+  "Server": false,
   "BasePath": "/",
-  "SrcDir": "../",
+  "SrcDir": "./",
   "OutputType": "json",
   "SiteMapDeep": 2,
   "DistDir": "",
   "NoLogging": false,
   "NoIndex": false,
+  "IncrementalBuild": true,
   "NoSiteMap": false,
   "ServerAddr":":9527"
 }
