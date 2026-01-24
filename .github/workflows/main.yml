@@ -1,0 +1,21 @@
+name: Parses Markdown files into JSON
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Parse Markdown
+        uses: ti/mdrest@v1
